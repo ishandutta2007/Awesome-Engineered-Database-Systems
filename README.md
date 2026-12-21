@@ -1,3 +1,5 @@
+![Awesome-Engineered-Database-Systems](assets/banner.svg)
+
 # Awesome-Engineered-Database-Systems
 
 $repo_name = 'Awesome-Engineered-Database-Systems'

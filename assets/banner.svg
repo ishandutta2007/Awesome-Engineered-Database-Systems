@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0a192f"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="100" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;190;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 60 250 Q 300 200 600 250 T 1140 240" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 70 Q 350 110 650 65 T 1140 80" stroke-dasharray="6 10" stroke="#818cf8">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Database Nodes (Background) -->
+  <g opacity="0.4">
+    <circle cx="150" cy="235" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="85" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="920" cy="245" r="4" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="140" font-size="44" font-weight="700" fill="url(#titleGrad)" letter-spacing="0.5">
+      Awesome-Engineered-Database-Systems
+    </text>
+    <text x="600" y="185" font-size="20" font-weight="400" fill="#cbd5e1">
+      Top Engineered Database Systems &amp; Open-Source Alternatives
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(600, 232)" font-size="13" font-weight="600">
+      <rect x="-255" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <text x="-180" y="4" fill="#7dd3fc">Engineered Systems</text>
+
+      <rect x="-85" y="-16" width="170" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-width="1"/>
+      <text x="0" y="4" fill="#c7d2fe">Open-Source First</text>
+
+      <rect x="105" y="-16" width="150" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <text x="180" y="4" fill="#7dd3fc">SaaS &amp; Hosted</text>
+    </g>
+  </g>
+</svg>
