@@ -12,3 +12,14 @@ You must give the entire response in English language
 
 ## ⭐ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Engineered-Database-Systems&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Engineered-Database-Systems&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Engineered-Database-Systems**! 🙏
+
+If you find this repository helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing
+- 📢 **Sharing** it with your network
+
+You can also support my work by buying me a coffee via my [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) ☕.
